@@ -1,0 +1,31 @@
+{
+  "title": "A Forward Extension Criterion for Finite Real Sidon Sets and the Absence of Difference 33 in the First Eight Mian\u2013Chowla Terms",
+  "upload_type": "software",
+  "description": "<p>Machine-checked Lean 4.37.1 formalization of A Forward Extension Criterion for Finite Real Sidon Sets and the Absence of Difference 33 in the First Eight Mian\u2013Chowla Terms (proved theorems: erdos_340_mian_chowla_forward_extension, erdos_340_mian_chowla_prefix_diff33). The standard Sidon definition supports a genuine general extension criterion and a finite verification of all 37 greedy exclusions without presupposing either conclusion. Verified with zero sorry, zero native_decide, Paradox/Mutation Gate, Clean-Room Sol audit, and 3-kernel lake comparator (Lean v4.37.1, NanoDa, con-ron).</p>",
+  "creators": [
+    {
+      "name": "Voskresenskii, Aleksei",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0001-8385-9704"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib4",
+    "formal verification",
+    "math.CO"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25601139",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/patators-commits/erdos-mian-chowla-real-sidon-extension",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
